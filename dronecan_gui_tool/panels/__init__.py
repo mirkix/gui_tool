@@ -12,6 +12,7 @@ from ..widgets import show_error
 from . import esc_panel
 from . import actuator_panel
 from . import RTK_panel
+from . import ntrip_panel
 from . import serial_panel
 from . import stats_panel
 from . import RemoteID_panel
@@ -43,6 +44,7 @@ PANELS = [
     PanelDescriptor(esc_panel),
     PanelDescriptor(actuator_panel),
     PanelDescriptor(RTK_panel),
+    PanelDescriptor(ntrip_panel),
     PanelDescriptor(serial_panel),
     PanelDescriptor(stats_panel),
     PanelDescriptor(RemoteID_panel),
